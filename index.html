@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>لأسيل ❤️</title>
+<style>
+  *{box-sizing:border-box}
+  body{
+    margin:0; min-height:100vh; display:flex; align-items:center; justify-content:center;
+    font-family:Arial,Tahoma,sans-serif;
+    background:linear-gradient(135deg,#160b16,#4a1029,#160b16);
+    color:#fff; overflow:hidden;
+  }
+  .hearts{position:fixed;inset:0;pointer-events:none}
+  .heart{position:absolute;font-size:24px;animation:float 7s linear infinite;opacity:.7}
+  @keyframes float{from{transform:translateY(110vh) rotate(0)}to{transform:translateY(-15vh) rotate(360deg)}}
+  .card{
+    width:min(92%,520px); padding:34px 25px; text-align:center;
+    background:rgba(255,255,255,.09); border:1px solid rgba(255,255,255,.18);
+    border-radius:28px; backdrop-filter:blur(12px);
+    box-shadow:0 20px 70px rgba(0,0,0,.4);
+  }
+  h1{font-size:38px;margin:0 0 8px}
+  .sub{opacity:.8;margin-bottom:25px}
+  .message{font-size:20px;line-height:1.9;min-height:150px}
+  button{
+    border:0;border-radius:999px;padding:14px 28px;font-size:18px;
+    background:#fff;color:#8d1746;cursor:pointer;font-weight:bold;
+  }
+  #surprise{display:none;margin-top:25px;font-size:22px;line-height:1.8}
+  .sig{margin-top:22px;opacity:.8}
+</style>
+</head>
+<body>
+<div class="hearts">
+  <span class="heart" style="left:8%;animation-delay:0s">❤️</span>
+  <span class="heart" style="left:24%;animation-delay:2s">💗</span>
+  <span class="heart" style="left:47%;animation-delay:4s">❤️</span>
+  <span class="heart" style="left:70%;animation-delay:1s">💕</span>
+  <span class="heart" style="left:88%;animation-delay:3s">❤️</span>
+</div>
+
+<div class="card">
+  <h1>لأسيل ❤️</h1>
+  <div class="sub">رسالة صغيرة من محمد</div>
+  <div class="message">
+    أسيل…<br>
+    مش عارف إمتى بقيتي جزء من يومي بالشكل ده،
+    بس عارف إن وجودك بقى فارق معايا أكتر مما تتخيلي.
+    حتى وقت الزعل، بفضل نفسي أصلّح كل حاجة وأشوفك مبسوطة.
+  </div>
+  <button onclick="showLove()">اضغطي هنا ❤️</button>
+  <div id="surprise">
+    أنا متمسك بيكي مش عشان خايف أخسرك…<br>
+    أنا متمسك بيكي عشان <b>إنتِ غالية عليا بجد.</b> ❤️<br>
+    <div class="sig">— محمد</div>
+  </div>
+</div>
+
+<script>
+function showLove(){
+  document.getElementById("surprise").style.display="block";
+}
+</script>
+</body>
+</html>
